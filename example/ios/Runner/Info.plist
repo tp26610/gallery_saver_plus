@@ -24,6 +24,12 @@
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Take photos and record videos to save to your photo library.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Record audio for videos you capture in this example.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Save photos and videos to your photo library and access the selected album.</string>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
 	<key>UIMainStoryboardFile</key>
